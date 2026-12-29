@@ -1,0 +1,19 @@
+{
+  "name": "weekend-five",
+  "version": "1.0.0",
+  "description": "Five personal AI tools in one local app",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --demo",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mammoth": "^1.13.1",
+    "unpdf": "^3.1.0"
+  }
+}
